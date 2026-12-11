@@ -1,2 +1,2 @@
 # python-practice.
-Grade 9 python practice script- variables: input, if else logic.
+Grade 9 Python practice scripts!
