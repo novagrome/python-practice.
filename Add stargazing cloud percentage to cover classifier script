@@ -1,0 +1,9 @@
+percentage = int(input("Input the cloud cover percentage"))
+if 0 <= percentage <= 20:
+    print("The sky is mostly clear and great for observing stars!")
+elif 21 <= percentage <= 60:
+    print("The sky is partially clouded and some stars might not be visible")
+elif 61 <= percentage <= 100:
+    print("The sky is very cloudy and very few stars are visible")
+else:
+    print("Invalid percentage! Please try again!")
